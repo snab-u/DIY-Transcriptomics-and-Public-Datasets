@@ -4,4 +4,4 @@ https://diytranscriptomics.com/
 https://www.nature.com/articles/s41467-021-22517-1
 https://pmc.ncbi.nlm.nih.gov/articles/PMC7068779/
 
-Raw lab data was omitted per lab confidentiality guidelines; synthetic test data included to demonstrate pipeline execution
+Raw lab data was omitted per lab confidentiality guidelines
