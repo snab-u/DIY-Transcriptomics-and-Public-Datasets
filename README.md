@@ -4,4 +4,6 @@ https://diytranscriptomics.com/
 https://www.nature.com/articles/s41467-021-22517-1
 https://pmc.ncbi.nlm.nih.gov/articles/PMC7068779/
 
+For DIY Transcriptomics, my main project was performing differential gene expression between bulk RNA-seq data from two groups of human patients: one had 5 patients with cutaneous leishmaniasis and another had 5 healthy patients.
+
 Raw lab data was omitted per lab confidentiality guidelines
